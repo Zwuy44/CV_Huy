@@ -1,0 +1,104 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #fce4ec);
+  margin: 0;
+  padding: 20px;
+}
+
+.cv-container {
+  max-width: 900px;
+  margin: auto;
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.photo img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #00bcd4;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.info h1 {
+  margin: 0;
+  font-size: 32px;
+  color: #00796b;
+}
+
+.info p {
+  margin: 6px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.section {
+  margin-top: 30px;
+}
+
+.section h2 {
+  color: #d81b60;
+  font-size: 22px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #f8bbd0;
+  padding-bottom: 5px;
+}
+
+.vertical-menu {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.vertical-menu li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #fce4ec;
+  color: #880e4f;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.vertical-menu li:hover {
+  background-color: #f8bbd0;
+  transform: scale(1.02);
+}
+
+.vertical-menu li span {
+  font-size: 18px;
+}
+
+.achievements {
+  list-style: none;
+  padding-left: 0;
+}
+
+.achievements li {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+.achievements li:hover {
+  background-color: #bbdefb;
+  transform: scale(1.02);
+}
